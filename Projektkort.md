@@ -17,7 +17,7 @@
 
 ## Roller
 
-- Alla skriver kod i mobben och byter förare var 15:e minut.
+- Alla skriver kod i mobben och byter förare var 10:e minut.
 - En person håller i flödet en vecka i taget: tittar på tavlan och ser till att reglerna hålls.
 - En person har kontakten med Gunnel och visar henne det som är klart.
 

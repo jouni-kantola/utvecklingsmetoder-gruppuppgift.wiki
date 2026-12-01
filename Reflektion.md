@@ -5,7 +5,7 @@ Vi mobbprogrammerade hela tiden och arbetade med en story i taget. En person hö
 ## Hur metoden påverkade arbetet
 
 - **Samarbetet:** Alla var med när koden skrevs, så ingen satt fast med en del som bara en person förstod. Granskningen gick fort, eftersom flera redan hade sett koden.
-- **Leveransförmågan:** När Gunnel ville ha *avboka* före *boka flera dagar i rad* flyttade vi upp storyn samma dag. Med Scrum hade den fått vänta till nästa sprint.
+- **Leveransförmågan:** När Gunnel ville ha *avboka* före *boka flera dagar i rad* flyttade vi upp storyn samma dag. Med Scrum hade den troligen fått vänta till nästa sprint.
 - **Kvaliteten:** Pipelinen stoppade en pull request där ett test var rött, och WIP limit på *Granskas* gjorde att vi granskade innan vi började på något nytt.
 
 ## Gunnels behov
